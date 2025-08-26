@@ -1,0 +1,21 @@
+name: ux_kit_hooks
+description: "Reusable utilities enhancing UX interactions"
+version: 0.0.1
+homepage: "https://github.com/CardosoShlomo/ux_kit_hooks.git"
+
+environment:
+  sdk: ^3.8.1
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_hooks: ^0.20.5
+
+  ux_kit_core: ^0.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
